@@ -1,5 +1,7 @@
 # 视频一键下载（Chrome 扩展）
 
+[English](README_EN.md)
+
 鼠标移到视频上点一下「下载」，立即按最高画质保存。支持 YouTube、X（Twitter）等主流网站。
 
 > 本仓库只包含**浏览器扩展源码**。下载由本地桌面程序 [TurboDL](https://github.com/yt-dlp/yt-dlp) 驱动（内置 yt-dlp / ffmpeg 引擎），需保持其运行。
