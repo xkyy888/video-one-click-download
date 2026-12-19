@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 260px; margin: 0; padding: 16px; font-family: "Microsoft YaHei", "Segoe UI", sans-serif; color: #1f2937; }
+  h1 { font-size: 15px; margin: 0 0 10px; }
+  .card { background: #f3f4f6; border-radius: 10px; padding: 10px 12px; font-size: 12px; line-height: 1.7; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; background: #9ca3af; }
+  .dot.on { background: #10b981; }
+  label { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 12px 0 0; cursor: pointer; }
+  .tip { font-size: 11px; color: #6b7280; margin-top: 12px; line-height: 1.6; }
+</style>
+</head>
+<body>
+  <h1>视频一键下载</h1>
+  <div class="card">
+    <span class="dot" id="dot"></span><span id="status">正在检查桌面程序…</span>
+  </div>
+  <label><input type="checkbox" id="sw" checked> 在视频上显示「下载」按钮</label>
+  <div class="tip">用法：打开 YouTube / X 等视频页面，鼠标移到视频上，点浮出的「下载」按钮即可保存最高画质。<br>需保持桌面程序 TurboDL 在运行。</div>
+  <script src="popup.js"></script>
+</body>
+</html>
